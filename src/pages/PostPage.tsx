@@ -14,6 +14,7 @@ export default function PostPage() {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
+    timeZone: 'UTC',
   });
 
   return (
